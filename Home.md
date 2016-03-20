@@ -4,7 +4,7 @@
   - The Process of CAD-ing the Robot, From Start to Finish
 
 - Robot Programming
-  - On the Navigation of the Robot
+  - [On the Navigation of the Robot](https://github.com/Pattonville-Robotics/Library-of-Alexandria/wiki/On-the-Navigation-of-the-Robot)
   - On the Distribution of Gamepad Buttons
 
 - Notebooking
