@@ -12,3 +12,7 @@
 
 - Community Outreach
   - Getting Corporate Sponsors
+
+***
+
+Examples are in the repository.
