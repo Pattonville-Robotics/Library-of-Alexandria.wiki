@@ -18,3 +18,6 @@
 - Get an easier way to edit the notebook
 - Teach during off-season, summer, pre-season
   - Not enough time to teach during the season
+- Velcro display, pieces can be rearranged
+- Fundraising
+- Predetermine roles for new members
