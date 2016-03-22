@@ -1,4 +1,7 @@
-[Table of Contents](https://github.com/Pattonville-Robotics/Library-of-Alexandria/wiki)
+[**Table of Contents**](https://github.com/Pattonville-Robotics/Library-of-Alexandria/wiki)
+
+***
+
 ### An Introduction
 
 To win virtually any design award beyond local qualifiers, a full CAD assembly of the robot is required. To accomplish this, the individual doing using the CAD software, in this case Autodesk Inventor, must be involved in the actual designing and building of the robot. Furthermore, each builder must have experience using CAD software so they can effectively prototype without having to use materials.
