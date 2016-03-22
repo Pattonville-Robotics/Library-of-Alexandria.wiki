@@ -1,4 +1,7 @@
-[Table of Contents](https://github.com/Pattonville-Robotics/Library-of-Alexandria/wiki)
+[**Table of Contents**](https://github.com/Pattonville-Robotics/Library-of-Alexandria/wiki)
+
+***
+
 ### Random Ideas to be Expounded Upon
 - Enclosed pit
 - Team primarily in stands
