@@ -10,6 +10,7 @@
 
 - Notebooking
   - [Things Needed for an Award Winning Notebook](https://github.com/Pattonville-Robotics/Library-of-Alexandria/wiki/Things-Needed-for-an-Award-Winning-Notebook)
+  - [How to Document Planning, Strategizing, and Early Stages of Robot Construction](https://github.com/Pattonville-Robotics/Library-of-Alexandria/wiki/How-to-Document-Planning,-Strategizing,-and-Early-Stage-of-Robot-Construction-in-the-Engineering-Notebook)
 
 - Community Outreach
   - Getting Corporate Sponsors
