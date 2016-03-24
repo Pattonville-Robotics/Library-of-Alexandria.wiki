@@ -9,7 +9,7 @@
   - On the Distribution of Gamepad Buttons
 
 - Notebooking
-  - Acquiring Media for the Notebook
+  - [Things Needed for an Award Winning Notebook](https://github.com/Pattonville-Robotics/Library-of-Alexandria/wiki/Things-Needed-for-an-Award-Winning-Notebook)
 
 - Community Outreach
   - Getting Corporate Sponsors
