@@ -1,0 +1,40 @@
+- Custom Cover Page and Side Panel
+- Table of Contents
+- Summary Page
+    - Team Name, Number, School, City, State
+    - Team Logo
+    - Team Summary
+        - What’s unique about the robot?
+        - What unique about the team?
+        - Why is the team a leader in FIRST?
+        - Picture of the Robot
+- Team Section
+    - History of Pattonville Robotics
+    - Team Member Bios
+    - Mentor Bios
+- Engineering Section
+    - Bill of Materials
+    - Overall Game Strategy 
+    - Season Schedules
+        - Build and Programming Schedules
+            - Break Down by Competition
+        - Season Start - Competition 1
+        - Competition 1 - Competition 2
+        - etc.
+    - Hand Drawn Diagrams and CAD Models
+    - Notebook Logs
+- Software Section
+    - Software Description
+        - Autonomous Description
+            - Autonomous Planning Sheets
+        - Tele-Op Description
+            - Controller Diagram
+    - Programming Classes + actual code
+    - Sensor Overview
+    - Control Award Submission Form
+- Community Outreach Section
+    - Sponsors
+    - Community Activities
+- Business and Sustainability Section
+    - Business Plan
+    - Expense Report
