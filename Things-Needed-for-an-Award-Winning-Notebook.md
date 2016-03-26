@@ -9,7 +9,7 @@
         - Why is the team a leader in FIRST?
         - Picture of the Robot
 - Team Section
-    - History of Pattonville Robotics
+    - History of Team
     - Team Member Bios
     - Mentor Bios
 - Engineering Section
