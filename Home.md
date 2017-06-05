@@ -8,8 +8,8 @@
   - [On Setting up the Code Repositories](https://github.com/Pattonville-Robotics/Library-of-Alexandria/wiki/On-Setting-up-the-Code-Repositories)
   - [On Creating a Simple OpMode]()
   - [On the Navigation of the Robot](https://github.com/Pattonville-Robotics/Library-of-Alexandria/wiki/On-the-Navigation-of-the-Robot)
-  - On the Distribution of Gamepad Buttons
-     - On the Uses and Setup of Toggle Buttons
+  - [On the Distribution of Gamepad Buttons]()
+     - [On Use of the `ToggleableGamepad` class]()
 
 - Notebooking
   - [Things Needed for an Award Winning Notebook](https://github.com/Pattonville-Robotics/Library-of-Alexandria/wiki/Things-Needed-for-an-Award-Winning-Notebook)
