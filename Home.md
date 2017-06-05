@@ -5,6 +5,7 @@
   - [The Process of CAD-ing the Robot, From Start to Finish](https://github.com/Pattonville-Robotics/Library-of-Alexandria/wiki/The-Process-of-CAD-ing-the-Robot,-From-Start-to-Finish)
 
 - Robot Programming
+  - [On Setting up the Code Repositories](https://github.com/Pattonville-Robotics/Library-of-Alexandria/wiki/On-Setting-up-the-Code-Repositories)
   - [On the Navigation of the Robot](https://github.com/Pattonville-Robotics/Library-of-Alexandria/wiki/On-the-Navigation-of-the-Robot)
   - On the Distribution of Gamepad Buttons
      - On the Uses and Setup of Toggle Buttons
