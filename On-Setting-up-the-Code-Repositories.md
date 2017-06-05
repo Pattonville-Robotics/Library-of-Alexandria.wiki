@@ -25,6 +25,7 @@
 ### Setting up Git
 1. Open the "Terminal" tab in Android Studio.
 2. Type the following: `git config --global user.email "email@example.com"`, replacing the example email with the one supplied in [Setting up GitHub](https://github.com/Pattonville-Robotics/Library-of-Alexandria/wiki/On-Setting-up-the-Code-Repositories#setting-up-github), and press "return".
+3. Type the following: `git config --global user.name "Mona Lisa"`, replacing the fake username with your own first and last name. This is *not* your username!
 
 ### Cloning the rest of the Repositories
 #### Repositories to be Cloned
