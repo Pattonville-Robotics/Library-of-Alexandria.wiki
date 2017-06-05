@@ -45,6 +45,12 @@ This process only needs to be done *once*! To pull changes from others, simple u
 5. When prompted by Android Studio in the "Event Log" tab, click the "Add root" option.
 6. Go back to step 1 using the next repository on the list above or finish if you have cloned every repository in the list.
 
+### Preventing mistakes
+1. Open the "Version Control" tab in Android Studio.
+2. Press the blue refresh symbol "Refresh VCS Changes".
+3. Click the green plus "Create new changelist" and title it "Don't Commit".
+4. Drag the 4 unknown files named for each repository to the new changelist called "Don't Commit".
+
 ***
 
 For extra help setting up, contact [@magneticflux-](https://github.com/magneticflux-)
