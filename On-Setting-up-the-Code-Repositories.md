@@ -21,3 +21,22 @@
 6. If there is no error, skip to step 8. If there is an error, cancel the import. 
 7. Go to "Open an existing Android Studio project" and select and open the folder "~/StudioProjects/Main-Repository"
 8. Click "Add root" on the "Unregistered VCS Root Detected" prompt to tell Android Studio that this project is a Git repository.
+
+### Setting up Git
+1. Open the "Terminal" tab in Android Studio.
+2. Type the following: `git config --global user.email "email@example.com"`, replacing the example email with the one supplied in [Setting up GitHub](https://github.com/Pattonville-Robotics/Library-of-Alexandria/wiki/On-Setting-up-the-Code-Repositories#setting-up-github), and press "return".
+
+### Cloning the rest of the Repositories
+#### Repositories to be Cloned
+- [2866](https://github.com/Pattonville-Robotics/2866)
+- [2867](https://github.com/Pattonville-Robotics/2867)
+- [7856](https://github.com/Pattonville-Robotics/7856)
+- [Common-Code](https://github.com/Pattonville-Robotics/Common-Code)
+
+#### For Each Repository to be Cloned
+1. Navigate to the repository page by clicking on the above link.
+2. Click on the 
+
+***
+
+For extra help setting up, contact [@magneticflux-](https://github.com/magneticflux-)
