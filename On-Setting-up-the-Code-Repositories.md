@@ -40,7 +40,10 @@ This process only needs to be done *once*! To pull changes from others, simple u
 #### For Each Repository to be Cloned
 1. Navigate to the repository page by clicking on the above link.
 2. Click on the green "Clone or download" button and copy the web URL, i.e. `https://github.com/Pattonville-Robotics/Common-Code.git`
-3. 
+3. Return to the "Terminal" tab of Android Studio and type in `rm -r $repository_name` and press return, where `$repository_name` is the name of the repository you are currently cloning.
+4. Type in `git clone $repository_url`, where `$repository_url` is the web URL you copied in step 2. This process will take some time on a slow network.
+5. When prompted by Android Studio in the "Event Log" tab, click the "Add root" option.
+6. Go back to step 1 using the next repository on the list above or finish if you have cloned every repository in the list.
 
 ***
 
