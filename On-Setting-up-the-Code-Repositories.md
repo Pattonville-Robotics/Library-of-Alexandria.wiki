@@ -2,6 +2,9 @@
 
 ***
 
+## Preface
+This process only needs to be done *once*! To pull changes from others, simple use the blue downward-facing arrow button "Update Project" in Android Studio to update all projects.
+
 ## Step-by-step Instructions
 ### Setting up GitHub
 1. Create a GitHub account. Add your name, email, etc.
@@ -29,14 +32,15 @@
 
 ### Cloning the rest of the Repositories
 #### Repositories to be Cloned
-- [2866](https://github.com/Pattonville-Robotics/2866)
-- [2867](https://github.com/Pattonville-Robotics/2867)
-- [7856](https://github.com/Pattonville-Robotics/7856)
-- [Common-Code](https://github.com/Pattonville-Robotics/Common-Code)
+- [ ] [2866](https://github.com/Pattonville-Robotics/2866)
+- [ ] [2867](https://github.com/Pattonville-Robotics/2867)
+- [ ] [7856](https://github.com/Pattonville-Robotics/7856)
+- [ ] [Common-Code](https://github.com/Pattonville-Robotics/Common-Code)
 
 #### For Each Repository to be Cloned
 1. Navigate to the repository page by clicking on the above link.
-2. Click on the 
+2. Click on the green "Clone or download" button and copy the web URL, i.e. `https://github.com/Pattonville-Robotics/Common-Code.git`
+3. 
 
 ***
 
